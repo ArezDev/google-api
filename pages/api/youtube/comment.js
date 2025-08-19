@@ -1,6 +1,6 @@
 import { google } from "googleapis";
 import cookie from "cookie";
-import { oauth2Client } from "../../lib/google";
+import { oauth2Client } from "../../../lib/google";
 
 export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).end();
